@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="level1Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="100%" style="stop-color:#818cf8"/>
+    </linearGradient>
+    <linearGradient id="level2Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#10b981"/>
+      <stop offset="100%" style="stop-color:#34d399"/>
+    </linearGradient>
+    <linearGradient id="level3Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f59e0b"/>
+      <stop offset="100%" style="stop-color:#fbbf24"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="#f8fafc"/>
+
+  <!-- Level 1: Batch Level -->
+  <g filter="url(#shadow)">
+    <rect x="50" y="30" width="700" height="130" rx="16" fill="white" stroke="#e2e8f0" stroke-width="2"/>
+    <rect x="50" y="30" width="700" height="40" rx="16" fill="url(#level1Grad)"/>
+    <rect x="50" y="54" width="700" height="16" fill="url(#level1Grad)"/>
+  </g>
+
+  <text x="80" y="58" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="white">
+    Level 1: raffaello.sh (Batch Level)
+  </text>
+  <text x="650" y="58" font-family="Inter, sans-serif" font-size="12" fill="rgba(255,255,255,0.8)">
+    Sequential →
+  </text>
+
+  <!-- Batch boxes -->
+  <g>
+    <rect x="100" y="90" width="120" height="50" rx="8" fill="#6366f1" opacity="0.1" stroke="#6366f1" stroke-width="2"/>
+    <text x="160" y="120" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#6366f1" text-anchor="middle">Batch 1</text>
+  </g>
+  <g>
+    <rect x="260" y="90" width="120" height="50" rx="8" fill="#6366f1" opacity="0.1" stroke="#6366f1" stroke-width="2"/>
+    <text x="320" y="120" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#6366f1" text-anchor="middle">Batch 2</text>
+  </g>
+  <g>
+    <rect x="420" y="90" width="120" height="50" rx="8" fill="#6366f1" opacity="0.1" stroke="#6366f1" stroke-width="2"/>
+    <text x="480" y="120" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#6366f1" text-anchor="middle">Batch 3</text>
+  </g>
+
+  <!-- Arrows between batches -->
+  <path d="M225 115 L255 115" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowPurple)"/>
+  <path d="M385 115 L415 115" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowPurple)"/>
+
+  <!-- Level 2: Story Level -->
+  <g filter="url(#shadow)">
+    <rect x="50" y="185" width="700" height="130" rx="16" fill="white" stroke="#e2e8f0" stroke-width="2"/>
+    <rect x="50" y="185" width="700" height="40" rx="16" fill="url(#level2Grad)"/>
+    <rect x="50" y="209" width="700" height="16" fill="url(#level2Grad)"/>
+  </g>
+
+  <text x="80" y="213" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="white">
+    Level 2: orchestrator.sh (Story Level)
+  </text>
+  <text x="660" y="213" font-family="Inter, sans-serif" font-size="12" fill="rgba(255,255,255,0.8)">
+    Parallel ⇉
+  </text>
+
+  <!-- Story boxes -->
+  <g>
+    <rect x="100" y="245" width="150" height="50" rx="8" fill="#10b981" opacity="0.1" stroke="#10b981" stroke-width="2"/>
+    <text x="175" y="275" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#10b981" text-anchor="middle">Story A</text>
+  </g>
+  <g>
+    <rect x="290" y="245" width="150" height="50" rx="8" fill="#10b981" opacity="0.1" stroke="#10b981" stroke-width="2"/>
+    <text x="365" y="275" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#10b981" text-anchor="middle">Story B</text>
+  </g>
+  <g>
+    <rect x="480" y="245" width="150" height="50" rx="8" fill="#10b981" opacity="0.1" stroke="#10b981" stroke-width="2"/>
+    <text x="555" y="275" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#10b981" text-anchor="middle">Story C</text>
+  </g>
+
+  <!-- Parallel indicator lines -->
+  <line x1="175" y1="240" x2="175" y2="235" stroke="#10b981" stroke-width="2" stroke-dasharray="4,2"/>
+  <line x1="365" y1="240" x2="365" y2="235" stroke="#10b981" stroke-width="2" stroke-dasharray="4,2"/>
+  <line x1="555" y1="240" x2="555" y2="235" stroke="#10b981" stroke-width="2" stroke-dasharray="4,2"/>
+
+  <!-- Level 3: Agent Level -->
+  <g filter="url(#shadow)">
+    <rect x="50" y="340" width="700" height="130" rx="16" fill="white" stroke="#e2e8f0" stroke-width="2"/>
+    <rect x="50" y="340" width="700" height="40" rx="16" fill="url(#level3Grad)"/>
+    <rect x="50" y="364" width="700" height="16" fill="url(#level3Grad)"/>
+  </g>
+
+  <text x="80" y="368" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="white">
+    Level 3: Agents (Phase Level)
+  </text>
+  <text x="650" y="368" font-family="Inter, sans-serif" font-size="12" fill="rgba(255,255,255,0.8)">
+    Sequential →
+  </text>
+
+  <!-- Agent boxes -->
+  <g>
+    <rect x="80" y="400" width="110" height="50" rx="8" fill="#f59e0b" opacity="0.1" stroke="#f59e0b" stroke-width="2"/>
+    <text x="135" y="430" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#f59e0b" text-anchor="middle">Planner</text>
+  </g>
+  <g>
+    <rect x="230" y="400" width="110" height="50" rx="8" fill="#f59e0b" opacity="0.1" stroke="#f59e0b" stroke-width="2"/>
+    <text x="285" y="430" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#f59e0b" text-anchor="middle">Coder</text>
+  </g>
+  <g>
+    <rect x="380" y="400" width="110" height="50" rx="8" fill="#f59e0b" opacity="0.1" stroke="#f59e0b" stroke-width="2"/>
+    <text x="435" y="430" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#f59e0b" text-anchor="middle">Reviewer</text>
+  </g>
+  <g>
+    <rect x="530" y="400" width="110" height="50" rx="8" fill="#f59e0b" opacity="0.1" stroke="#f59e0b" stroke-width="2"/>
+    <text x="585" y="430" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#f59e0b" text-anchor="middle">Tester</text>
+  </g>
+
+  <!-- Arrows between agents -->
+  <defs>
+    <marker id="arrowOrange" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#f59e0b"/>
+    </marker>
+  </defs>
+  <path d="M195 425 L225 425" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrowOrange)"/>
+  <path d="M345 425 L375 425" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrowOrange)"/>
+  <path d="M495 425 L525 425" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrowOrange)"/>
+
+  <!-- Connecting arrows between levels -->
+  <defs>
+    <marker id="arrowGray" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <path d="M400 160 L400 180" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#arrowGray)"/>
+  <path d="M400 315 L400 335" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#arrowGray)"/>
+</svg>

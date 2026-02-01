@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <linearGradient id="autoGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#10b981"/>
+      <stop offset="100%" style="stop-color:#34d399"/>
+    </linearGradient>
+    <linearGradient id="aiGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="100%" style="stop-color:#818cf8"/>
+    </linearGradient>
+    <linearGradient id="manualGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f59e0b"/>
+      <stop offset="100%" style="stop-color:#fbbf24"/>
+    </linearGradient>
+    <filter id="conflictShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-opacity="0.1"/>
+    </filter>
+    <marker id="flowArrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="400" fill="#f8fafc"/>
+
+  <!-- Title -->
+  <text x="400" y="40" font-family="Inter, sans-serif" font-size="24" font-weight="700" fill="#1e293b" text-anchor="middle">
+    Conflict Resolution Strategy
+  </text>
+  <text x="400" y="65" font-family="Inter, sans-serif" font-size="14" fill="#64748b" text-anchor="middle">
+    Three-layer fallback system for handling merge conflicts
+  </text>
+
+  <!-- Flow container -->
+  <g filter="url(#conflictShadow)">
+    <rect x="50" y="90" width="700" height="280" rx="16" fill="white"/>
+  </g>
+
+  <!-- Conflict Icon -->
+  <g transform="translate(100, 150)">
+    <circle cx="30" cy="30" r="30" fill="#fef2f2" stroke="#ef4444" stroke-width="2"/>
+    <text x="30" y="38" font-family="Inter, sans-serif" font-size="28" fill="#ef4444" text-anchor="middle">!</text>
+    <text x="30" y="85" font-family="Inter, sans-serif" font-size="13" fill="#64748b" text-anchor="middle">Conflict</text>
+    <text x="30" y="100" font-family="Inter, sans-serif" font-size="13" fill="#64748b" text-anchor="middle">Detected</text>
+  </g>
+
+  <!-- Arrow to AUTO -->
+  <path d="M165 180 L205 180" stroke="#94a3b8" stroke-width="2" marker-end="url(#flowArrow)"/>
+
+  <!-- AUTO Strategy -->
+  <g transform="translate(220, 130)">
+    <rect width="140" height="100" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+    <rect width="140" height="30" rx="12" fill="url(#autoGrad)"/>
+    <rect y="18" width="140" height="12" fill="url(#autoGrad)"/>
+    <text x="70" y="22" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="white" text-anchor="middle">AUTO</text>
+    <text x="70" y="55" font-family="Inter, sans-serif" font-size="11" fill="#10b981" text-anchor="middle">Git auto-merge</text>
+    <text x="70" y="72" font-family="Inter, sans-serif" font-size="11" fill="#10b981" text-anchor="middle">Fast & automatic</text>
+    <text x="70" y="92" font-family="Inter, sans-serif" font-size="10" fill="#64748b" text-anchor="middle">~80% of conflicts</text>
+  </g>
+
+  <!-- Success check for AUTO -->
+  <g transform="translate(290, 250)">
+    <text font-family="Inter, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">Success?</text>
+    <text x="0" y="18" font-family="Inter, sans-serif" font-size="10" fill="#10b981" text-anchor="middle">Yes → Done</text>
+  </g>
+
+  <!-- Arrow to AI -->
+  <path d="M365 180 L405 180" stroke="#94a3b8" stroke-width="2" marker-end="url(#flowArrow)"/>
+  <text x="385" y="165" font-family="Inter, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">No</text>
+
+  <!-- AI Strategy -->
+  <g transform="translate(420, 130)">
+    <rect width="140" height="100" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+    <rect width="140" height="30" rx="12" fill="url(#aiGrad)"/>
+    <rect y="18" width="140" height="12" fill="url(#aiGrad)"/>
+    <text x="70" y="22" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="white" text-anchor="middle">AI</text>
+    <text x="70" y="55" font-family="Inter, sans-serif" font-size="11" fill="#6366f1" text-anchor="middle">Claude analysis</text>
+    <text x="70" y="72" font-family="Inter, sans-serif" font-size="11" fill="#6366f1" text-anchor="middle">Smart resolution</text>
+    <text x="70" y="92" font-family="Inter, sans-serif" font-size="10" fill="#64748b" text-anchor="middle">~18% of conflicts</text>
+  </g>
+
+  <!-- Success check for AI -->
+  <g transform="translate(490, 250)">
+    <text font-family="Inter, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">Success?</text>
+    <text x="0" y="18" font-family="Inter, sans-serif" font-size="10" fill="#6366f1" text-anchor="middle">Yes → Done</text>
+  </g>
+
+  <!-- Arrow to MANUAL -->
+  <path d="M565 180 L605 180" stroke="#94a3b8" stroke-width="2" marker-end="url(#flowArrow)"/>
+  <text x="585" y="165" font-family="Inter, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">No</text>
+
+  <!-- MANUAL Strategy -->
+  <g transform="translate(620, 130)">
+    <rect width="140" height="100" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+    <rect width="140" height="30" rx="12" fill="url(#manualGrad)"/>
+    <rect y="18" width="140" height="12" fill="url(#manualGrad)"/>
+    <text x="70" y="22" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="white" text-anchor="middle">MANUAL</text>
+    <text x="70" y="55" font-family="Inter, sans-serif" font-size="11" fill="#f59e0b" text-anchor="middle">Human review</text>
+    <text x="70" y="72" font-family="Inter, sans-serif" font-size="11" fill="#f59e0b" text-anchor="middle">Full control</text>
+    <text x="70" y="92" font-family="Inter, sans-serif" font-size="10" fill="#64748b" text-anchor="middle">~2% of conflicts</text>
+  </g>
+
+  <!-- Progress bar showing distribution -->
+  <g transform="translate(100, 310)">
+    <text x="0" y="0" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748b">Resolution Distribution:</text>
+    <rect x="0" y="15" width="600" height="20" rx="10" fill="#e2e8f0"/>
+    <rect x="0" y="15" width="480" height="20" rx="10" fill="url(#autoGrad)"/>
+    <rect x="480" y="15" width="108" height="20" fill="url(#aiGrad)"/>
+    <rect x="588" y="15" width="12" height="20" rx="10" fill="url(#manualGrad)"/>
+    <text x="240" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="white" text-anchor="middle">80%</text>
+    <text x="534" y="30" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="white" text-anchor="middle">18%</text>
+    <text x="594" y="30" font-family="Inter, sans-serif" font-size="9" font-weight="600" fill="white" text-anchor="middle">2%</text>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(100, 355)">
+    <circle cx="8" cy="8" r="6" fill="#10b981"/>
+    <text x="22" y="12" font-family="Inter, sans-serif" font-size="11" fill="#64748b">Automatic</text>
+    <circle cx="108" cy="8" r="6" fill="#6366f1"/>
+    <text x="122" y="12" font-family="Inter, sans-serif" font-size="11" fill="#64748b">AI-Assisted</text>
+    <circle cx="218" cy="8" r="6" fill="#f59e0b"/>
+    <text x="232" y="12" font-family="Inter, sans-serif" font-size="11" fill="#64748b">Manual Review</text>
+  </g>
+</svg>

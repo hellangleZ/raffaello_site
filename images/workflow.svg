@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450">
+  <defs>
+    <linearGradient id="simpleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#10b981"/>
+      <stop offset="100%" style="stop-color:#34d399"/>
+    </linearGradient>
+    <linearGradient id="standardGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="100%" style="stop-color:#818cf8"/>
+    </linearGradient>
+    <linearGradient id="fullGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f59e0b"/>
+      <stop offset="100%" style="stop-color:#fbbf24"/>
+    </linearGradient>
+    <filter id="wfShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity="0.1"/>
+    </filter>
+    <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrowPurple" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#6366f1"/>
+    </marker>
+    <marker id="arrowAmber" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#f59e0b"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="450" fill="#f8fafc"/>
+
+  <!-- Title -->
+  <text x="450" y="40" font-family="Inter, sans-serif" font-size="24" font-weight="700" fill="#1e293b" text-anchor="middle">
+    Workflow Options
+  </text>
+
+  <!-- Simple Workflow -->
+  <g filter="url(#wfShadow)">
+    <rect x="30" y="70" width="260" height="350" rx="16" fill="white"/>
+    <rect x="30" y="70" width="260" height="45" rx="16" fill="url(#simpleGrad)"/>
+    <rect x="30" y="99" width="260" height="16" fill="url(#simpleGrad)"/>
+  </g>
+
+  <text x="160" y="100" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="white" text-anchor="middle">
+    Simple
+  </text>
+  <text x="160" y="140" font-family="Inter, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">
+    Quick tasks, bug fixes
+  </text>
+
+  <!-- Simple workflow steps -->
+  <g>
+    <rect x="80" y="170" width="120" height="45" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+    <text x="140" y="198" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#10b981" text-anchor="middle">Coder</text>
+  </g>
+  <path d="M140 220 L140 250" stroke="#10b981" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <g>
+    <rect x="80" y="255" width="120" height="45" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+    <text x="140" y="283" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#10b981" text-anchor="middle">Done</text>
+  </g>
+
+  <text x="160" y="340" font-family="Inter, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">
+    1 phase
+  </text>
+  <rect x="100" y="360" width="120" height="30" rx="15" fill="#10b981" opacity="0.1"/>
+  <text x="160" y="380" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#10b981" text-anchor="middle">
+    Fastest
+  </text>
+
+  <!-- Standard Workflow -->
+  <g filter="url(#wfShadow)">
+    <rect x="320" y="70" width="260" height="350" rx="16" fill="white"/>
+    <rect x="320" y="70" width="260" height="45" rx="16" fill="url(#standardGrad)"/>
+    <rect x="320" y="99" width="260" height="16" fill="url(#standardGrad)"/>
+  </g>
+
+  <text x="450" y="100" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="white" text-anchor="middle">
+    Standard
+  </text>
+  <text x="450" y="140" font-family="Inter, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">
+    Features with review
+  </text>
+
+  <!-- Standard workflow steps -->
+  <g>
+    <rect x="370" y="160" width="100" height="40" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+    <text x="420" y="185" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#6366f1" text-anchor="middle">Planner</text>
+  </g>
+  <path d="M420 205 L420 225" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowPurple)"/>
+  <g>
+    <rect x="370" y="230" width="100" height="40" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+    <text x="420" y="255" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#6366f1" text-anchor="middle">Coder</text>
+  </g>
+  <path d="M420 275 L420 295" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowPurple)"/>
+  <g>
+    <rect x="370" y="300" width="100" height="40" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+    <text x="420" y="325" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#6366f1" text-anchor="middle">Reviewer</text>
+  </g>
+
+  <text x="450" y="370" font-family="Inter, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">
+    3 phases
+  </text>
+  <rect x="390" y="380" width="120" height="30" rx="15" fill="#6366f1" opacity="0.1"/>
+  <text x="450" y="400" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#6366f1" text-anchor="middle">
+    Recommended
+  </text>
+
+  <!-- Full-Stack Workflow -->
+  <g filter="url(#wfShadow)">
+    <rect x="610" y="70" width="260" height="350" rx="16" fill="white"/>
+    <rect x="610" y="70" width="260" height="45" rx="16" fill="url(#fullGrad)"/>
+    <rect x="610" y="99" width="260" height="16" fill="url(#fullGrad)"/>
+  </g>
+
+  <text x="740" y="100" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="white" text-anchor="middle">
+    Full-Stack
+  </text>
+  <text x="740" y="140" font-family="Inter, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">
+    Complete with testing
+  </text>
+
+  <!-- Full-Stack workflow steps -->
+  <g>
+    <rect x="680" y="155" width="80" height="35" rx="6" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+    <text x="720" y="178" font-family="Inter, sans-serif" font-size="11" font-weight="500" fill="#f59e0b" text-anchor="middle">Planner</text>
+  </g>
+  <path d="M720 195 L720 210" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <g>
+    <rect x="680" y="215" width="80" height="35" rx="6" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+    <text x="720" y="238" font-family="Inter, sans-serif" font-size="11" font-weight="500" fill="#f59e0b" text-anchor="middle">Coder</text>
+  </g>
+  <path d="M720 255 L720 270" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <g>
+    <rect x="680" y="275" width="80" height="35" rx="6" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+    <text x="720" y="298" font-family="Inter, sans-serif" font-size="11" font-weight="500" fill="#f59e0b" text-anchor="middle">Reviewer</text>
+  </g>
+  <path d="M720 315 L720 330" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <g>
+    <rect x="680" y="335" width="80" height="35" rx="6" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+    <text x="720" y="358" font-family="Inter, sans-serif" font-size="11" font-weight="500" fill="#f59e0b" text-anchor="middle">Tester</text>
+  </g>
+
+  <text x="740" y="395" font-family="Inter, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">
+    4 phases
+  </text>
+  <rect x="680" y="402" width="120" height="30" rx="15" fill="#f59e0b" opacity="0.1"/>
+  <text x="740" y="422" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#f59e0b" text-anchor="middle">
+    Most Thorough
+  </text>
+</svg>

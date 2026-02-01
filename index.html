@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raffaello - AI-Powered Parallel Development</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-content">
+      <a href="#" class="logo" data-nav="home">
+        <img src="images/raffaello.png" alt="Raffaello" class="logo-img">
+        <span class="logo-text">Raffaello</span>
+      </a>
+      <nav class="nav">
+        <a href="#" class="nav-link" data-nav="home" data-i18n="nav.home">Home</a>
+        <a href="#" class="nav-link" data-nav="docs" data-i18n="nav.docs">Documentation</a>
+        <a href="https://github.com/hellangleZ/raffaello_site" class="nav-link" target="_blank">GitHub</a>
+      </nav>
+      <div class="header-actions">
+        <button class="lang-switch" id="langSwitch">
+          <span class="lang-en">EN</span>
+          <span class="lang-divider">/</span>
+          <span class="lang-zh">中文</span>
+        </button>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main">
+    <!-- Home Section -->
+    <section class="home-section" id="homeSection">
+      <!-- Hero -->
+      <div class="hero">
+        <div class="hero-content">
+          <div class="hero-badge" data-i18n="hero.badge">AI-Powered Development</div>
+          <h1 class="hero-title">
+            <span data-i18n="hero.title1">Parallel Development</span>
+            <span class="hero-title-highlight" data-i18n="hero.title2">at Scale</span>
+          </h1>
+          <p class="hero-description" data-i18n="hero.description">
+            Raffaello orchestrates multiple AI agents to implement features in parallel,
+            reducing development time from hours to minutes while maintaining code quality.
+          </p>
+          <div class="hero-actions">
+            <a href="#" class="btn btn-primary" data-nav="docs" data-doc="quickstart">
+              <span data-i18n="hero.getStarted">Get Started</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#" class="btn btn-secondary" data-nav="docs" data-doc="architecture">
+              <span data-i18n="hero.learnMore">Learn More</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="images/raffaello.png" alt="Raffaello - Ninja Turtle" class="hero-image hero-mascot">
+        </div>
+      </div>
+
+      <!-- Features -->
+      <div class="features">
+        <h2 class="section-title" data-i18n="features.title">Core Features</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon feature-icon-parallel">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </div>
+            <h3 class="feature-title" data-i18n="features.parallel.title">Parallel Execution</h3>
+            <p class="feature-description" data-i18n="features.parallel.description">
+              Execute multiple stories simultaneously, reducing total development time by 3-5x.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon feature-icon-agents">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title" data-i18n="features.agents.title">Multi-Agent System</h3>
+            <p class="feature-description" data-i18n="features.agents.description">
+              Specialized agents for planning, coding, reviewing, and testing work together seamlessly.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon feature-icon-merge">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="18" cy="18" r="3"></circle>
+                <circle cx="6" cy="6" r="3"></circle>
+                <path d="M6 21V9a9 9 0 0 0 9 9"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title" data-i18n="features.merge.title">Smart Merging</h3>
+            <p class="feature-description" data-i18n="features.merge.description">
+              Intelligent conflict resolution with AUTO, AI, and MANUAL strategies.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon feature-icon-workflow">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </div>
+            <h3 class="feature-title" data-i18n="features.workflow.title">Flexible Workflows</h3>
+            <p class="feature-description" data-i18n="features.workflow.description">
+              Choose from simple, standard, or full-stack workflows based on your needs.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Architecture Preview -->
+      <div class="architecture-preview">
+        <h2 class="section-title" data-i18n="architecture.title">Three-Layer Architecture</h2>
+        <p class="section-subtitle" data-i18n="architecture.subtitle">
+          Raffaello uses a three-layer architecture for efficient parallel processing
+        </p>
+        <div class="architecture-diagram">
+          <img src="images/architecture.svg" alt="Architecture Diagram" class="architecture-image">
+        </div>
+      </div>
+
+      <!-- Comparison -->
+      <div class="comparison-section">
+        <h2 class="section-title" data-i18n="comparison.title">Why Raffaello?</h2>
+        <div class="comparison-container">
+          <img src="images/parallel.svg" alt="Parallel Comparison" class="comparison-image">
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="cta-section">
+        <h2 class="cta-title" data-i18n="cta.title">Ready to Speed Up Your Development?</h2>
+        <p class="cta-description" data-i18n="cta.description">
+          Get started with Raffaello in minutes and experience the power of parallel AI development.
+        </p>
+        <a href="#" class="btn btn-primary btn-lg" data-nav="docs" data-doc="quickstart">
+          <span data-i18n="cta.button">Read the Quick Start Guide</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Documentation Section -->
+    <section class="docs-section" id="docsSection" style="display: none;">
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <h3 class="sidebar-title" data-i18n="sidebar.title">Documentation</h3>
+          <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <nav class="sidebar-nav" id="sidebarNav">
+          <!-- Generated by JavaScript -->
+        </nav>
+      </aside>
+      <div class="content" id="content">
+        <div class="content-header">
+          <div class="breadcrumb" id="breadcrumb"></div>
+        </div>
+        <article class="article" id="article">
+          <!-- Markdown content rendered here -->
+        </article>
+        <aside class="toc" id="toc">
+          <h4 class="toc-title" data-i18n="toc.title">On This Page</h4>
+          <nav class="toc-nav" id="tocNav">
+            <!-- Generated by JavaScript -->
+          </nav>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="images/raffaello.png" alt="Raffaello" class="footer-logo-img">
+        <span class="footer-logo-text">Raffaello</span>
+      </div>
+      <p class="footer-text" data-i18n="footer.text">
+        Built with AI, for AI-powered development
+      </p>
+      <div class="footer-links">
+        <a href="#" data-nav="docs" data-doc="readme" data-i18n="footer.docs">Documentation</a>
+        <span class="footer-divider">|</span>
+        <a href="https://github.com/hellangleZ/raffaello_site" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.0/marked.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
